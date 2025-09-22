@@ -1,0 +1,246 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+header {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+  background-color: #36454f;
+  color: whitesmoke;
+  padding: 16px 32px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.3);
+}
+
+.quintessential-regular {
+  font-family: "Quintessential", cursive;
+  font-weight: 400;
+  font-style: italic;
+}
+
+.create-area {
+  background: #fff;
+  padding: 15px;
+  border-radius: 8px;
+  border: 2px solid #6e7892;
+  width: 300px;
+  margin: 30px auto;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  position: relative;
+  transition: box-shadow 0.3s ease-in-out;
+}
+
+.create-area:hover {
+  box-shadow: 4px 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+.create-area input,
+.create-area textarea {
+  padding: 10px;
+  border: 2px solid #766a94;
+  border-radius: 6px;
+  font-family: inherit;
+  font-size: 14px;
+}
+
+.create-area textarea {
+  resize: none;
+}
+
+.create-area button {
+  position: absolute;
+  bottom: -20px;
+  right: 20px;
+  background: #36454f;
+  color: white;
+  border: none;
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+  cursor: pointer;
+  font-size: 20px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+  transition: transform 0.2s ease-in-out;
+}
+
+.create-area button:hover {
+  transform: scale(1.1);
+}
+
+.notes-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  justify-content: center;
+  margin-top: 40px;
+}
+
+.note {
+  background: #fff;
+  padding: 15px;
+  border-radius: 10px;
+  border: 2px solid #ccc;
+  box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.1);
+  width: 250px;
+  min-height: 120px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  transition: all 0.3s ease-in-out;
+  word-wrap: break-word;
+  overflow-wrap: break-word;
+  white-space: pre-wrap;
+}
+
+.note:hover {
+  border-color: #36454f;
+  box-shadow: 4px 4px 10px rgba(0, 0, 0, 0.2);
+  transform: translateY(-3px);
+}
+
+.note h3 {
+  margin-bottom: 8px;
+  font-size: 18px;
+}
+
+.note p {
+  font-size: 14px;
+  color: #444;
+  white-space: pre-wrap;
+  word-wrap: break-word;
+  overflow-wrap: break-word;
+  margin-bottom: 12px;
+}
+
+.note-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.complete-btn {
+  background: #4caf50;
+  border: none;
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+  cursor: pointer;
+  color: white;
+  font-size: 18px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+  transition: background 0.2s ease-in-out, transform 0.2s;
+}
+.complete-btn:hover {
+  background: #388e3c;
+  transform: scale(1.1);
+}
+
+.delete-btn {
+  background: #ff4d4d;
+  border: none;
+  border-radius: 6px;
+  padding: 8px 12px;
+  cursor: pointer;
+  color: white;
+  font-size: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background 0.2s ease-in-out, transform 0.2s;
+}
+.delete-btn:hover {
+  background: #e60000;
+  transform: scale(1.05);
+}
+.notes-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  justify-content: flex-start;
+}
+
+.edit-btn {
+  background: #2196f3;
+  border: none;
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+  cursor: pointer;
+  color: white;
+  font-size: 18px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+  transition: background 0.2s ease-in-out, transform 0.2s;
+}
+
+.edit-btn:hover {
+  background: #1976d2;
+  transform: scale(1.1);
+}
+
+.edit-container {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.edit-container input,
+.edit-container textarea {
+  padding: 10px;
+  border: 2px solid #6e7892;
+  border-radius: 6px;
+  font-family: inherit;
+  font-size: 14px;
+  outline: none;
+  transition: border 0.2s ease-in-out, box-shadow 0.2s;
+}
+
+.edit-container input:focus,
+.edit-container textarea:focus {
+  border-color: #36454f;
+  box-shadow: 0 0 6px rgba(54, 69, 79, 0.3);
+}
+
+.save-container {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 8px;
+}
+
+.save-btn {
+  background: #2196f3;
+  border-radius: 50%;
+  width: 42px;
+  height: 42px;
+  cursor: pointer;
+  color: white;
+  font-size: 18px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+  transition: background 0.2s ease-in-out, transform 0.2s;
+}
+
+.save-btn:hover:not(.disabled) {
+  background: #1976d2;
+  transform: scale(1.1);
+}
+
+.save-btn.disabled {
+  background: #b0c4de;
+  cursor: not-allowed;
+  transform: none;
+  box-shadow: none;
+}
